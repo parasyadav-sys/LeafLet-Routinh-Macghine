@@ -1,0 +1,199 @@
+.mission-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background: #f6f7fb;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 5px;
+}
+
+/* ---------------- CARD ---------------- */
+.form-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: 0.2s;
+}
+
+.form-card:hover {
+  transform: translateY(-1px);
+}
+
+/* ---------------- HEADINGS ---------------- */
+.form-card h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* ---------------- INPUTS ---------------- */
+.input {
+  width: 100%;
+  padding: 11px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.2s;
+  font-size: 14px;
+  background: #fff;
+}
+
+.input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.12);
+}
+
+/* ---------------- ROW ---------------- */
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.half {
+  width: 50%;
+}
+
+/* ---------------- LOCATION INPUT ---------------- */
+.location-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  align-items: center;
+}
+
+/* ---------------- BUTTONS ---------------- */
+.add-btn {
+  padding: 10px 14px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background: #111827;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.primary-btn:hover {
+  background: #000;
+}
+
+.route-btn {
+  width: 100%;
+  padding: 12px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.route-btn:hover {
+  background: #059669;
+  transform: translateY(-1px);
+}
+
+/* ---------------- LIST ---------------- */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* DRAG ITEM */
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  background: #fafafa;
+  transition: 0.2s;
+}
+
+.list-item:hover {
+  background: #f3f4f6;
+  transform: scale(1.01);
+}
+
+/* DRAG HANDLE */
+.drag-handle {
+  cursor: grab;
+  flex: 1;
+  font-weight: 500;
+  color: #333;
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0.6;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .half {
+    width: 100%;
+  }
+
+  .location-input {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+/* .leaflet-container {
+  height: 100%;
+  width: 100%;
+} */
+
+.leaflet-routing-container {
+  display: none !important;
+}
